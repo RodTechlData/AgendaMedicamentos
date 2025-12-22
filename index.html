@@ -700,7 +700,7 @@
                 <div class="tracking-card">
                     <div class="tracking-header">
                         <div class="tracking-title">🥗 Alimentación</div>
-                        <div id="feedingTotal" class="progress-text">0 / 240 ml</div>
+                        <div id="feedingTotal" class="progress-text">0 / 1500 ml</div>
                     </div>
                     <div class="progress-container">
                         <div class="progress-bar">
@@ -717,7 +717,7 @@
                 <div class="tracking-card">
                     <div class="tracking-header">
                         <div class="tracking-title">💧 Hidratación</div>
-                        <div id="hydrationTotal" class="progress-text">0 / 1000 ml</div>
+                        <div id="hydrationTotal" class="progress-text">0 / 1500 ml</div>
                     </div>
                     <div class="progress-container">
                         <div class="progress-bar">
@@ -880,8 +880,8 @@
         (() => {
             const STORAGE_KEY = 'agendaFarmacos_v1';
             const MAX_TRACKING_DAYS = 7;
-            const FEEDING_LIMIT = 240;
-            const HYDRATION_LIMIT = 1000;
+            const FEEDING_LIMIT = 1500;
+            const HYDRATION_LIMIT = 1500;
             const TIMES = ['08:30', '11:00', '13:30', '16:30', '19:00'];
 
             const todayKey = new Date().toISOString().slice(0, 10);
